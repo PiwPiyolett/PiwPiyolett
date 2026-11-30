@@ -210,27 +210,14 @@ Berkontribusi memindahkan perencanaan BWA ke **Hub**, server kolaborasi tim berb
 
 <div align="center">
 
-<img width="82%" src="./profile-summary-card-output/maroongold/0-profile-details.svg" alt="ringkasan profil"/>
+<img src="./assets/cards/summary.svg" alt="Statistik GitHub: kontribusi setahun, streak sekarang dan terpanjang, repo, commit, pull request, bintang" width="100%"/>
 
-<img width="49%" src="./profile-summary-card-output/maroongold/3-stats.svg" alt="statistik"/>
-<img width="49%" src="./profile-summary-card-output/maroongold/1-repos-per-language.svg" alt="bahasa per repositori"/>
+<img src="./assets/cards/languages.svg" alt="Bahasa yang dipakai di repo publik" width="49%"/>
+<img src="./assets/cards/hours.svg" alt="Jam commit paling sering, dalam WIB" width="49%"/>
 
-<img width="49%" src="./profile-summary-card-output/maroongold/2-most-commit-language.svg" alt="bahasa commit terbanyak"/>
-<img width="49%" src="./profile-summary-card-output/maroongold/4-productive-time.svg" alt="waktu produktif"/>
+<img src="./assets/cards/calendar.svg" alt="Kalender kontribusi setahun terakhir" width="100%"/>
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PiwPiyolett&hide_border=true&background=2A0A0A&stroke=F0C060&ring=F0C060&fire=46C7D0&currStreakLabel=F0C060&sideLabels=F5E6C8&currStreakNum=F5E6C8&sideNums=F5E6C8&dates=B08968&titleColor=F0C060" alt="streak"/>
-
-</div>
-
----
-
-### Contributions
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/PiwPiyolett/PiwPiyolett/output/github-snake-dark.svg" alt="snake animation"/>
+<sub>Kartu buatan sendiri, digambar ulang setiap hari oleh <a href="./scripts/cards/generate.mjs">scripts/cards/generate.mjs</a>.</sub>
 
 </div>
 

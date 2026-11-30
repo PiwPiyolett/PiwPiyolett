@@ -1,0 +1,47 @@
+name: Profile cards
+
+# Redraws the stat cards in assets/cards from public GitHub data (scripts/cards/generate.mjs).
+on:
+  schedule:
+    - cron: "0 17 * * *"   # sekali sehari, pukul 00.00 WIB
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/cards/**"
+      - ".github/workflows/cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Draw the cards
+        run: node scripts/cards/generate.mjs "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit when something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cards
+          if git diff --cached --quiet; then
+            echo "Kartu tidak berubah."
+          else
+            git commit -m "Update profile cards"
+            git push
+          fi
