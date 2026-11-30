@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Ariqo Banyusila Abrar · AI Engineer · App Builder" width="100%"/>
+<img src="./assets/header.svg" alt="Ariqo Banyusila Abrar · AI Engineer · App Builder · Cyber Security" width="100%"/>
 
 <br/>
 
