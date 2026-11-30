@@ -41,16 +41,16 @@
   <clipPath id="barClip"><rect x="30" y="64" width="435" height="14" rx="7"/></clipPath>
   <rect x="30" y="64" width="435" height="14" rx="7" fill="#2b1a12"/>
   <g clip-path="url(#barClip)">
-  <rect class="widen" style="--w:0.10s" x="30.0" y="64" width="279.4" height="14" fill="#F0C060"/>
-  <rect class="widen" style="--w:0.22s" x="309.4" y="64" width="80.5" height="14" fill="#46C7D0"/>
-  <rect class="widen" style="--w:0.34s" x="389.8" y="64" width="39.0" height="14" fill="#E07A4F"/>
-  <rect class="widen" style="--w:0.46s" x="428.8" y="64" width="17.3" height="14" fill="#8FD6A0"/>
-  <rect class="widen" style="--w:0.58s" x="446.1" y="64" width="9.9" height="14" fill="#C9962F"/>
-  <rect class="widen" style="--w:0.70s" x="456.1" y="64" width="8.9" height="14" fill="#B08968"/>
+  <rect class="widen" style="--w:0.10s" x="30.0" y="64" width="277.5" height="14" fill="#F0C060"/>
+  <rect class="widen" style="--w:0.22s" x="307.5" y="64" width="82.9" height="14" fill="#46C7D0"/>
+  <rect class="widen" style="--w:0.34s" x="390.4" y="64" width="38.7" height="14" fill="#E07A4F"/>
+  <rect class="widen" style="--w:0.46s" x="429.1" y="64" width="17.2" height="14" fill="#8FD6A0"/>
+  <rect class="widen" style="--w:0.58s" x="446.3" y="64" width="9.8" height="14" fill="#C9962F"/>
+  <rect class="widen" style="--w:0.70s" x="456.1" y="64" width="8.8" height="14" fill="#B08968"/>
   </g>
-  <g class="in" style="--w:0.30s"><circle cx="34" cy="108" r="6" fill="#F0C060"/><text x="48" y="112" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">TypeScript</text><text x="224" y="112" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">64,2%</text></g>
-  <g class="in" style="--w:0.38s"><circle cx="260" cy="108" r="6" fill="#46C7D0"/><text x="274" y="112" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">JavaScript</text><text x="450" y="112" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">18,5%</text></g>
-  <g class="in" style="--w:0.46s"><circle cx="34" cy="140" r="6" fill="#E07A4F"/><text x="48" y="144" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">Rust</text><text x="224" y="144" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">9,0%</text></g>
+  <g class="in" style="--w:0.30s"><circle cx="34" cy="108" r="6" fill="#F0C060"/><text x="48" y="112" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">TypeScript</text><text x="224" y="112" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">63,8%</text></g>
+  <g class="in" style="--w:0.38s"><circle cx="260" cy="108" r="6" fill="#46C7D0"/><text x="274" y="112" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">JavaScript</text><text x="450" y="112" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">19,1%</text></g>
+  <g class="in" style="--w:0.46s"><circle cx="34" cy="140" r="6" fill="#E07A4F"/><text x="48" y="144" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">Rust</text><text x="224" y="144" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">8,9%</text></g>
   <g class="in" style="--w:0.54s"><circle cx="260" cy="140" r="6" fill="#8FD6A0"/><text x="274" y="144" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">CSS</text><text x="450" y="144" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">4,0%</text></g>
   <g class="in" style="--w:0.62s"><circle cx="34" cy="172" r="6" fill="#C9962F"/><text x="48" y="176" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">HTML</text><text x="224" y="176" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">2,3%</text></g>
   <g class="in" style="--w:0.70s"><circle cx="260" cy="172" r="6" fill="#B08968"/><text x="274" y="176" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="14" fill="#F5E6C8">Python</text><text x="450" y="176" text-anchor="end" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="13" fill="#B08968">2,0%</text></g>
