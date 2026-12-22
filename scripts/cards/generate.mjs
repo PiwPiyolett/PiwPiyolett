@@ -1,4 +1,4 @@
-// Draws the profile's own stat cards in the header's style (maroon, gold, teal gem): assets/cards/*.svg.
+// Draws the profile's own stat cards in the header's style (soot, fire, burning chains): assets/cards/*.svg.
 //   GITHUB_TOKEN=… node scripts/cards/generate.mjs [login]
 //   node scripts/cards/generate.mjs --fixture data.json      (draw from saved data, no network)
 //   node scripts/cards/generate.mjs --save data.json [login] (also keep the fetched data)
@@ -14,27 +14,47 @@ const TZ_OFFSET_H = 7;
 // ---------- theme ----------
 
 const C = {
-  bg1: "#1c0f07",
-  bg2: "#2a0d0a",
-  bg3: "#0d0705",
-  gold: "#F0C060",
-  goldDeep: "#C8892A",
-  cream: "#F5E6C8",
-  muted: "#B08968",
-  teal: "#46C7D0",
-  tealLight: "#9FF3F7",
-  empty: "#2b1a12",
+  bg1: "#0c0509",
+  bg2: "#1d0f19",
+  bg3: "#3a1410",
+  gold: "#F7AB4D",
+  goldDeep: "#D9541E",
+  cream: "#F3E2D6",
+  muted: "#C29A80",
+  violet: "#CF9BE0",
+  violetLight: "#EBCDF5",
+  empty: "#3a211f",
 };
 const SERIF = "Georgia,'Times New Roman',serif";
 const SANS = "'Trebuchet MS','Segoe UI',Verdana,sans-serif";
-const LANG_COLORS = ["#F0C060", "#46C7D0", "#E07A4F", "#8FD6A0", "#C9962F", "#B08968", "#9FA8E8"];
-const CAL_LEVELS = ["#2b1a12", "#5c3a14", "#a06a22", "#e0a640", "#ffd98a"];
+const LANG_COLORS = ["#F7AB4D", "#CF9BE0", "#E2521F", "#F3E2D6", "#A8652E", "#8C6BB0", "#8E3B2A"];
+const CAL_LEVELS = ["#3a211f", "#7a2a14", "#b5421a", "#f08a34", "#ffd48a"];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const nf = new Intl.NumberFormat("id-ID");
 const dayMonth = (iso) => new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${iso}T00:00:00Z`));
 
-/** The parts every card shares: background, frame, title with the gem, and the motion rules. */
+/** A burning chain that hangs across the top right corner; every other link is seen edge-on. */
+function cornerChain(width) {
+  const at = (t) => [width - 124 + 118 * t, 6 + 22 * t + 13 * 4 * t * (1 - t)];
+  const count = 19;
+  let out = "";
+  for (let i = 0; i <= count; i++) {
+    const [x, y] = at(i / count);
+    const [nx, ny] = at(i / count + 0.01);
+    const turn = (Math.atan2(ny - y, nx - x) * 180) / Math.PI;
+    const link = i % 2 ? `<rect x="-5.2" y="-2.9" width="10.4" height="5.8" rx="2.9" fill="none"/>` : `<path d="M-4.4 0H4.4"/>`;
+    out += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${turn.toFixed(1)})"><g stroke="#8a3a1a" stroke-width="1.7" stroke-linecap="round">${link}</g><g class="hot" style="--w:${(-i * 0.12).toFixed(2)}s" stroke="#ffb454" stroke-width="1.7" stroke-linecap="round">${link}</g></g>`;
+  }
+  const [a, b] = [at(0.3), at(0.72)];
+  return `<g>${fire(a[0], a[1], 0.24)}${fire(b[0], b[1], 0.3)}${out}</g>`;
+}
+
+/** A small flame, base at x, y; s = 1 is about 72 px tall. */
+const fire = (x, y, s) =>
+  `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s})"><g class="lick" style="--w:${(-(x % 7) / 5).toFixed(2)}s">${[["#b5361a", 1], ["#ee7424", 0.7], ["#ffd07a", 0.4]].map(([fill, k]) => `<path transform="scale(${k})" fill="${fill}" d="M-19 0C-27 -16 -15 -27 -13 -42C-9 -33 -7 -29 -3 -31C-7 -45 4 -55 1 -72C14 -57 11 -44 13 -35C17 -39 18 -44 17 -50C27 -34 25 -13 19 0Z"/>`).join("")}</g></g>`;
+
+/** The parts every card shares: background, frame, title with the flame, and the motion rules. */
 function card(width, height, title, body, extraStyle = "") {
   return `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(title)}">
   <title>${esc(title)}</title>
@@ -46,35 +66,31 @@ function card(width, height, title, body, extraStyle = "") {
     @keyframes grow { from { transform: scaleY(0); } }
     .widen { transform-box: fill-box; transform-origin: left; animation: widen 1.1s cubic-bezier(.2,.8,.2,1) var(--w, 0s) backwards; }
     @keyframes widen { from { transform: scaleX(0); } }
+    .hot { animation: hot 3.4s ease-in-out var(--w, 0s) infinite; }
+    @keyframes hot { 0%, 55%, 100% { opacity: .25; } 25% { opacity: 1; } }
     .twinkle { animation: twinkle 3.2s ease-in-out var(--w, 0s) infinite; }
     @keyframes twinkle { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    .lick { transform-origin: 0 0; animation: lick 1.1s ease-in-out var(--w, 0s) infinite; }
+    @keyframes lick { 0%, 100% { transform: scaleY(1) skewX(0deg); } 33% { transform: scaleY(1.14) skewX(-6deg); } 66% { transform: scaleY(.9) skewX(6deg); } }
     ${extraStyle}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="${C.bg1}"/><stop offset=".55" stop-color="${C.bg2}"/><stop offset="1" stop-color="${C.bg3}"/>
     </linearGradient>
-    <radialGradient id="aura" cx=".5" cy="0" r=".9">
-      <stop offset="0" stop-color="#8a5a1c" stop-opacity=".35"/><stop offset="1" stop-color="#2a0a0a" stop-opacity="0"/>
+    <radialGradient id="aura" cx=".5" cy="1.1" r=".8">
+      <stop offset="0" stop-color="#d14a17" stop-opacity=".34"/><stop offset="1" stop-color="#7a1f10" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFF1CC"/><stop offset=".5" stop-color="#F3C766"/><stop offset="1" stop-color="${C.goldDeep}"/>
-    </linearGradient>
-    <linearGradient id="gem" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#C9FBFD"/><stop offset=".5" stop-color="${C.teal}"/><stop offset="1" stop-color="#147A86"/>
+      <stop offset="0" stop-color="#FFF3D6"/><stop offset=".5" stop-color="#FFC766"/><stop offset="1" stop-color="${C.goldDeep}"/>
     </linearGradient>
   </defs>
   <rect width="${width}" height="${height}" rx="16" fill="url(#bg)"/>
   <rect width="${width}" height="${height}" rx="16" fill="url(#aura)"/>
   <rect x="6" y="6" width="${width - 12}" height="${height - 12}" rx="12" fill="none" stroke="${C.gold}" stroke-opacity=".3"/>
-  <g fill="none" stroke="${C.gold}" stroke-opacity=".28" stroke-width="1.1">
-    <path d="M${width - 6} 44 H${width - 46} L${width - 62} 28 H${width - 120}"/>
-    <path d="M${width - 6} 58 H${width - 34}"/>
-  </g>
-  <circle class="twinkle" cx="${width - 120}" cy="28" r="2.4" fill="${C.gold}"/>
-  <circle class="twinkle" style="--w:1.4s" cx="${width - 34}" cy="58" r="2" fill="${C.teal}"/>
-  <path d="M30 22 L37 32 L30 42 L23 32 Z" fill="url(#gem)" stroke="#FFF1CC" stroke-width=".8"/>
+  ${cornerChain(width)}
+  ${fire(30, 41, 0.3)}
   <text x="46" y="39" font-family="${SERIF}" font-size="21" font-weight="700" fill="url(#gold)">${esc(title)}</text>
 ${body}
 </svg>
@@ -193,11 +209,11 @@ ${big(110, nf.format(total), "KONTRIBUSI", first ? `${dayMonth(first)} – sekar
   <g transform="translate(290 122)">
     <circle r="${R}" fill="none" stroke="${C.empty}" stroke-width="7"/>
     <circle class="ring" r="${R}" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" transform="rotate(-90)" stroke-dasharray="${(circ * ringFill).toFixed(1)} ${circ.toFixed(1)}"/>
-    <path class="twinkle" d="M0 -${R + 17} L5 -${R + 10} L0 -${R + 3} L-5 -${R + 10} Z" fill="url(#gem)"/>
+    ${fire(0, -(R + 3), 0.18)}
     <text class="in" style="--w:.3s" y="12" text-anchor="middle" font-family="${SERIF}" font-size="34" font-weight="700" fill="${C.cream}">${current.length}</text>
   </g>
   <g class="in" style="--w:.4s" text-anchor="middle">
-    <text x="290" y="188" font-family="${SANS}" font-size="13" letter-spacing="1.5" fill="${C.teal}">STREAK SEKARANG</text>
+    <text x="290" y="188" font-family="${SANS}" font-size="13" letter-spacing="1.5" fill="${C.violet}">STREAK SEKARANG</text>
     <text x="290" y="205" font-family="${SANS}" font-size="11.5" fill="${C.muted}">${esc(current.length ? `hari · ${range(current)}` : "mulai lagi hari ini")}</text>
   </g>
 ${big(460, String(longest.length), "STREAK TERPANJANG", longest.length ? `hari · ${range(longest)}` : "belum ada", 0.5)}
@@ -207,7 +223,7 @@ ${big(460, String(longest.length), "STREAK TERPANJANG", longest.length ? `hari �
   ${mini(900, nf.format(stars), "BINTANG", 0.5)}
   <path class="in" style="--w:.6s" d="${area}" fill="${C.gold}" fill-opacity=".18"/>
   <path class="draw" d="${line}" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linejoin="round"/>
-  <circle class="twinkle" cx="${peak[0].toFixed(1)}" cy="${peak[1].toFixed(1)}" r="3.5" fill="${C.tealLight}"/>
+  <circle class="twinkle" cx="${peak[0].toFixed(1)}" cy="${peak[1].toFixed(1)}" r="3.5" fill="${C.violetLight}"/>
   <text x="${x1}" y="214" text-anchor="end" font-family="${SANS}" font-size="10.5" fill="${C.muted}">kontribusi per minggu</text>`;
   const style = `.ring { animation: ring 1.6s cubic-bezier(.2,.8,.2,1) .3s backwards; }
     @keyframes ring { from { stroke-dasharray: 0 ${circ.toFixed(1)}; } }
@@ -250,7 +266,7 @@ function hoursCard({ hours }) {
   const bars = hours
     .map((v, h) => {
       const height = Math.max(v ? 3 : 1.5, ((base - top) * v) / max);
-      const color = h === peak ? C.teal : v ? C.gold : C.empty;
+      const color = h === peak ? C.violet : v ? C.gold : C.empty;
       return `<rect class="grow" style="--w:${(0.1 + h * 0.03).toFixed(2)}s" x="${(x0 + h * (w + gap)).toFixed(1)}" y="${(base - height).toFixed(1)}" width="${w}" height="${height.toFixed(1)}" rx="3" fill="${color}"${h === peak ? "" : ` fill-opacity="${v ? 0.85 : 1}"`}/>`;
     })
     .join("\n  ");

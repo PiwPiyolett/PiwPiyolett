@@ -4,12 +4,12 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F0C060&center=true&vCenter=true&width=620&lines=AI+Engineer+%26+App+Builder;TJKT+Cyber+Security+%40+SMK+Telkom+Purwokerto;Building+AI%2C+mobile+%26+desktop+apps;Always+learning%2C+always+shipping+%E2%9C%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7AB4D&center=true&vCenter=true&width=620&lines=AI+Engineer+%26+App+Builder;TJKT+Cyber+Security+%40+SMK+Telkom+Purwokerto;Building+AI%2C+mobile+%26+desktop+apps;Always+learning%2C+always+shipping+%E2%9C%A8)](https://git.io/typing-svg)
 
 [![Instagram](https://img.shields.io/badge/Instagram-banyusilaabrar__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/banyusilaabrar_/)
-[![Build With Agent](https://img.shields.io/github/v/release/PiwPiyolett/build-with-agent?style=for-the-badge&label=Build%20With%20Agent&color=46C7D0&labelColor=2A0A0A)](https://github.com/PiwPiyolett/build-with-agent/releases/latest)
+[![Build With Agent](https://img.shields.io/github/v/release/PiwPiyolett/build-with-agent?style=for-the-badge&label=Build%20With%20Agent&color=D9541E&labelColor=1D0F19)](https://github.com/PiwPiyolett/build-with-agent/releases/latest)
 
-![Profile Views](https://komarev.com/ghpvc/?username=PiwPiyolett&label=Profile%20views&color=F0C060&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=PiwPiyolett&label=Profile%20views&color=F7AB4D&style=flat)
 [![Followers](https://img.shields.io/github/followers/PiwPiyolett?label=Follow&style=social)](https://github.com/PiwPiyolett)
 
 </div>
@@ -28,77 +28,24 @@ Halo! Saya **Ariqo**, siswa **SMK Telkom Purwokerto** jurusan **TJKT Cyber Secur
 
 ---
 
-### Featured Project
+### Projects
 
-<table>
-<tr>
-<td width="55%">
-<a href="https://github.com/PiwPiyolett/build-with-agent"><img src="https://raw.githubusercontent.com/PiwPiyolett/build-with-agent/main/docs/home-umum.jpg" alt="Halaman Utama Build With Agent" width="100%"/></a>
-</td>
-<td>
-
-#### [Build With Agent (BWA)](https://github.com/PiwPiyolett/build-with-agent)
-
-Dari satu kalimat ide menjadi peta fitur, desain layar, task yang dikerjakan **Claude Code** atau **Codex** lewat MCP, PRD, atau website. Gratis dan berjalan di komputer sendiri.
-
-*From a one-line idea to a feature map, screen designs, tasks for coding agents, a PRD, or a website.*
-
-[![Release](https://img.shields.io/github/v/release/PiwPiyolett/build-with-agent?color=F0C060&labelColor=2A0A0A&label=rilis)](https://github.com/PiwPiyolett/build-with-agent/releases/latest)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-2A0A0A?logo=anthropic&logoColor=F0C060)
-
-[Unduh](https://github.com/PiwPiyolett/build-with-agent/releases/latest) · [Tur bergambar](https://github.com/PiwPiyolett/build-with-agent/blob/main/docs/TUR.md) · [Tour (EN)](https://github.com/PiwPiyolett/build-with-agent/blob/main/docs/TOUR.md)
-
-</td>
-</tr>
-</table>
-
-### More Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[SIGAP](https://github.com/PiwPiyolett/SIGAP-Siswa)**: keselamatan berkendara siswa<br/>
-Tiga aplikasi Expo yang saling terhubung: [Siswa](https://github.com/PiwPiyolett/SIGAP-Siswa), [Sekolah](https://github.com/PiwPiyolett/SIGAP-Sekolah), dan [Family](https://github.com/PiwPiyolett/SIGAP-Family).
-
-![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-**[AutoNotes](https://github.com/PiwPiyolett/AutoNotes)**: pencatat anti-typo<br/>
-Aplikasi desktop ringan yang membetulkan salah ketik saat menulis.
-
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[3D Model AI Assistant](https://github.com/PiwPiyolett/3D-Model-AI-Assistant)**<br/>
-Asisten AI dengan avatar model Live2D.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Live2D](https://img.shields.io/badge/Live2D-2A0A0A)
-
-</td>
-<td width="50%" valign="top">
-
-**Hub** · *proyek tim, segera publik*<br/>
-Berkontribusi memindahkan perencanaan BWA ke **Hub**, server kolaborasi tim berbasis Rust milik Enklav Cybernetics.
-
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white)
-
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/PiwPiyolett/build-with-agent"><img src="./assets/projects/bwa.svg" alt="Build With Agent: dari satu kalimat ide menjadi peta fitur, PRD, dan task untuk Claude Code atau Codex. TypeScript, Electron, MCP." width="400"/></a>
+<a href="https://github.com/PiwPiyolett/CekHalal"><img src="./assets/projects/cekhalal.svg" alt="CekHalal: pra-asesmen halal, AI memeriksa dokumen per butir dan auditor yang memutuskan. Node.js, Qwen, RAG." width="400"/></a>
+<a href="https://github.com/PiwPiyolett/portal-lssm-showcase"><img src="./assets/projects/portal-lssm.svg" alt="Portal LSSM: pra-audit ISO/IEC 27001 dengan AI lokal yang wajib menunjukkan kutipan buktinya. Node.js, Ollama, Qwen 3." width="400"/></a>
+<a href="https://github.com/PiwPiyolett/SIGAP-Siswa"><img src="./assets/projects/sigap.svg" alt="SIGAP: keselamatan berkendara siswa, mendeteksi kecelakaan lalu mengirim SOS beserta lokasinya. Expo, React Native, Firebase." width="400"/></a>
+<a href="https://github.com/PiwPiyolett/AutoNotes"><img src="./assets/projects/autonotes.svg" alt="AutoNotes: catatan desktop offline yang membetulkan salah ketik saat kamu menulis. Tauri, Rust, React." width="400"/></a>
+<a href="https://github.com/PiwPiyolett/3D-Model-AI-Assistant"><img src="./assets/projects/icegirl.svg" alt="IceGirl: asisten suara AI dengan avatar Live2D yang bicara dan berekspresi. Node.js, Live2D, Claude API." width="400"/></a>
+</p>
 
 <details>
 <summary><b>Proyek lainnya</b></summary>
 <br/>
 
+- **Hub** (*proyek tim, segera publik*): berkontribusi memindahkan perencanaan BWA ke Hub, server kolaborasi tim berbasis Rust milik Enklav Cybernetics
+- Build With Agent: [Unduh](https://github.com/PiwPiyolett/build-with-agent/releases/latest) · [Tur bergambar](https://github.com/PiwPiyolett/build-with-agent/blob/main/docs/TUR.md) · [Tour (EN)](https://github.com/PiwPiyolett/build-with-agent/blob/main/docs/TOUR.md)
+- SIGAP terdiri dari tiga aplikasi yang saling terhubung: [Siswa](https://github.com/PiwPiyolett/SIGAP-Siswa), [Sekolah](https://github.com/PiwPiyolett/SIGAP-Sekolah), dan [Family](https://github.com/PiwPiyolett/SIGAP-Family)
 - [VidownAB](https://github.com/PiwPiyolett/VidownAB): pengunduh video YouTube dan TikTok (Python + yt-dlp)
 - [PAS-Project-2026](https://github.com/PiwPiyolett/PAS-Project-2026): uji kerentanan dan membaca log serangan di SIEM Wazuh
 - [Jurnal-Trading-For-Scalper](https://github.com/PiwPiyolett/Jurnal-Trading-For-Scalper): jurnal trading untuk scalper (Supabase)
@@ -196,7 +143,7 @@ Berkontribusi memindahkan perencanaan BWA ke **Hub**, server kolaborasi tim berb
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-2A0A0A?style=for-the-badge&logo=anthropic&logoColor=F0C060)
+![MCP](https://img.shields.io/badge/MCP-1D0F19?style=for-the-badge&logo=anthropic&logoColor=F7AB4D)
 
 **Security & Network**
 
